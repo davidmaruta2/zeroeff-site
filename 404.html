@@ -3,13 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <title>Redirecting to ZeroEff</title>
-  <link rel="canonical" href="https://zeroeff.com/" />
-  <meta http-equiv="refresh" content="0; url=https://zeroeff.com/" />
   <script>
-    location.replace('https://zeroeff.com/');
+    location.replace(location.hostname.endsWith(".github.io") ? "/zeroeff-site/" : "https://zeroeff.com/");
   </script>
 </head>
-<body>
-  <p>Redirecting to <a href="https://zeroeff.com/">zeroeff.com</a>…</p>
-</body>
+<body><p>Redirecting...</p></body>
 </html>
